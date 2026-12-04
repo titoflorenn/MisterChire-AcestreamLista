@@ -6,7 +6,7 @@ en una M3U. No necesita instalar un navegador ni abrir reproducciones.
 La lista prevista para la suscripción del servidor es:
 
 ```
-https://raw.githubusercontent.com/titoflorenn/misterchire-acestream/main/canales.m3u
+https://raw.githubusercontent.com/titoflorenn/MisterChire-AcestreamLista/main/canales.m3u
 ```
 
 El actualizador consulta `https://www.misterchire.com/catalogo.json` cada tres

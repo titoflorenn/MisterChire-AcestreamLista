@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 SOURCE = 'https://www.misterchire.com/catalogo.json'
 OUTPUT = ROOT / 'canales.m3u'
-REPOSITORY = 'titoflorenn/misterchire-acestream'
+REPOSITORY = 'titoflorenn/MisterChire-AcestreamLista'
 MAX_BYTES = 5 * 1024 * 1024
 MIN_CHANNELS = 12
 HASH = re.compile(r'^acestream://([0-9a-f]{40})$', re.I)
