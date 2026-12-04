@@ -1,0 +1,806 @@
+{
+  "OriginalBytesPreserved": true,
+  "NewReview": [
+    {
+      "Name": "Azteca 7",
+      "URL": "https://raw.githubusercontent.com/tv-logo/tv-logos/d32e347bb7c4c640dceec23957802ad9182f58a6/countries/mexico/azteca-7-mx.png",
+      "Tree": "d32e347bb7c4c640dceec23957802ad9182f58a6",
+      "Blob": "dbc24cb699ee5430981ae42d307749dbca80d4d8",
+      "SHA256": "34acabfefc6ad7157ac40aa533ac9ca2bd99036c587a4e39841d859380a4961f",
+      "Asset": "tv-34acabfefc6ad7157ac40aa533ac9ca2bd99036c587a4e39841d859380a4961f.png"
+    },
+    {
+      "Name": "NBC Sports",
+      "URL": "https://raw.githubusercontent.com/tv-logo/tv-logos/d32e347bb7c4c640dceec23957802ad9182f58a6/countries/united-states/nbc-sports-us.png",
+      "Tree": "d32e347bb7c4c640dceec23957802ad9182f58a6",
+      "Blob": "8bc274b5899f5f759fc92b8a248b0130631517df",
+      "SHA256": "721a943fd5976838c217fede10b0c4672b2cf5f5f99df4fd013cd9e38f118e3c",
+      "Asset": "tv-721a943fd5976838c217fede10b0c4672b2cf5f5f99df4fd013cd9e38f118e3c.png"
+    },
+    {
+      "Name": "NBA League Pass",
+      "URL": "https://raw.githubusercontent.com/tv-logo/tv-logos/d32e347bb7c4c640dceec23957802ad9182f58a6/misc/sports/ppv-live/nba-league-pass.png",
+      "Tree": "d32e347bb7c4c640dceec23957802ad9182f58a6",
+      "Blob": "2c507bfcd63d6d41fdb3304ffc87e060129a9f13",
+      "SHA256": "a7226a3660da396e03b0b084e592863e25dccf3a879aa798463a0d3c15b3a848",
+      "Asset": "tv-a7226a3660da396e03b0b084e592863e25dccf3a879aa798463a0d3c15b3a848.png"
+    },
+    {
+      "Name": "Azteca Deportes",
+      "URL": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Aztecadeporteslogo.png",
+      "Source": "https://commons.wikimedia.org/wiki/File:Aztecadeporteslogo.png",
+      "SHA256": "ddc5bdd7511d6e4fc495e285e2859e1553d05907f1647baa1c788541b928ada9",
+      "Asset": "tv-ddc5bdd7511d6e4fc495e285e2859e1553d05907f1647baa1c788541b928ada9.png"
+    }
+  ],
+  "PreviouslyBundledProof": [
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-4c1d6423361862e59cf1987e61e9bceed2e81902c4c89ad222547b287ab9057c.png",
+        "sha256": "4c1d6423361862e59cf1987e61e9bceed2e81902c4c89ad222547b287ab9057c",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/a-punt-es.png",
+        "bytes": 4778,
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-bd638ac3e877d8a54b34b2bcb65788150fabb20ed3985f03d7c951ba282d8f3d.png",
+        "sha256": "bd638ac3e877d8a54b34b2bcb65788150fabb20ed3985f03d7c951ba282d8f3d",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/cuatro-es.png",
+        "bytes": 2723,
+        "width": 512,
+        "height": 118
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-4fad78a85fa88f0d12b9e55af255977e6404cb8f27ab7729d707e76e585358e7.png",
+        "sha256": "4fad78a85fa88f0d12b9e55af255977e6404cb8f27ab7729d707e76e585358e7",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/esport-3-es.png",
+        "bytes": 36953,
+        "width": 512,
+        "height": 393
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-1dda823b033145fdacedc6bc07c603d227102ab159a78aaa11626364cad6d4c1.png",
+        "sha256": "1dda823b033145fdacedc6bc07c603d227102ab159a78aaa11626364cad6d4c1",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/tve-1-es.png",
+        "bytes": 7823,
+        "width": 512,
+        "height": 1013
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-287a35b1aa8208574c9b250d7a087d70c925598f953125dbf07426b7b1bbaacb.png",
+        "sha256": "287a35b1aa8208574c9b250d7a087d70c925598f953125dbf07426b7b1bbaacb",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+        "bytes": 5006,
+        "width": 512,
+        "height": 318
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-514143c68d1366bfbf823a5dae1e8bb49676cecdad8c91ff221c77edb3549d8a.png",
+        "sha256": "514143c68d1366bfbf823a5dae1e8bb49676cecdad8c91ff221c77edb3549d8a",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/real-madrid-tv-es.png",
+        "bytes": 10541,
+        "width": 512,
+        "height": 587
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-9049a2cc7619914ed626fa115f04834529c80abdff5e9e3ae43600d810722a63.png",
+        "sha256": "9049a2cc7619914ed626fa115f04834529c80abdff5e9e3ae43600d810722a63",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/tdp-es.png",
+        "bytes": 7601,
+        "width": 512,
+        "height": 339
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-535f6a5fcd6ba6fedfe0392eef90fb072f38c9d3b4813bb04fa6028f4781a609.png",
+        "sha256": "535f6a5fcd6ba6fedfe0392eef90fb072f38c9d3b4813bb04fa6028f4781a609",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png",
+        "bytes": 2634,
+        "width": 512,
+        "height": 265
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-fa13e94d67a3121ba30b22909d7e615620be2382887afe900cac8ec92d991e83.png",
+        "sha256": "fa13e94d67a3121ba30b22909d7e615620be2382887afe900cac8ec92d991e83",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/eurosport-1-es.png",
+        "bytes": 5093,
+        "width": 512,
+        "height": 52
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-4f944e614ff63dd1b2f4c1a1213d0904af72f1c6d894a9564bf148a248e8bb39.png",
+        "sha256": "4f944e614ff63dd1b2f4c1a1213d0904af72f1c6d894a9564bf148a248e8bb39",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/eurosport-2-es.png",
+        "bytes": 6138,
+        "width": 512,
+        "height": 52
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-5eefdab7097b7c210b7a751d5193a2d09f18feae5eafc83e9dded638ed515e55.png",
+        "sha256": "5eefdab7097b7c210b7a751d5193a2d09f18feae5eafc83e9dded638ed515e55",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/liga-de-campeones-2-uhd-por-movistar-plus-es.png",
+        "bytes": 8460,
+        "width": 512,
+        "height": 156
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-05d6ae9e842d4806cd4d4e464dd3db8d814bfa15ca52468f47cdb93de97f1976.png",
+        "sha256": "05d6ae9e842d4806cd4d4e464dd3db8d814bfa15ca52468f47cdb93de97f1976",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/liga-de-campeones-por-movistar-plus-es.png",
+        "bytes": 10422,
+        "width": 512,
+        "height": 227
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-7eba4ca98550fedfc62203c0d236a3643dcabd4a7719063c0b7ecb478dcd1b2d.png",
+        "sha256": "7eba4ca98550fedfc62203c0d236a3643dcabd4a7719063c0b7ecb478dcd1b2d",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-1-es.png",
+        "bytes": 2438,
+        "width": 512,
+        "height": 265
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-f85ee7096ffd4a22d3f05ad05715e621c7f2d6293ec4bf0940c542ce59fb82f5.png",
+        "sha256": "f85ee7096ffd4a22d3f05ad05715e621c7f2d6293ec4bf0940c542ce59fb82f5",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-2-es.png",
+        "bytes": 2764,
+        "width": 512,
+        "height": 265
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-be621e3a60408b706bba6616bac1fc41b07bc952b25e4ef7bca66d10700c5f14.png",
+        "sha256": "be621e3a60408b706bba6616bac1fc41b07bc952b25e4ef7bca66d10700c5f14",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-3-es.png",
+        "bytes": 2915,
+        "width": 512,
+        "height": 265
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-a741af3409d2ebf382f686a7ce15006e941745ffcbbd5c03c0b03c667c28b274.png",
+        "sha256": "a741af3409d2ebf382f686a7ce15006e941745ffcbbd5c03c0b03c667c28b274",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-laliga-2-es.png",
+        "bytes": 3361,
+        "width": 512,
+        "height": 213
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-310fda3259ce67d71653e8c40dd2d7f39ba4ca658debc1de4043bb0ed05f677d.png",
+        "sha256": "310fda3259ce67d71653e8c40dd2d7f39ba4ca658debc1de4043bb0ed05f677d",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-laliga-es.png",
+        "bytes": 3751,
+        "width": 512,
+        "height": 265
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-90cabc41ef062c1cdfb0a05da3808ec5bbb42870c9510fe7fba7908facdf4f39.png",
+        "sha256": "90cabc41ef062c1cdfb0a05da3808ec5bbb42870c9510fe7fba7908facdf4f39",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-2-por-movistar-plus-es.png",
+        "bytes": 3494,
+        "width": 512,
+        "height": 153
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-6403c0c18909a78c440885a71db12d5c78bae31a24825878bac4ce2f5579cfa7.png",
+        "sha256": "6403c0c18909a78c440885a71db12d5c78bae31a24825878bac4ce2f5579cfa7",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-3-por-movistar-plus-es.png",
+        "bytes": 3505,
+        "width": 512,
+        "height": 153
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-08785d8feacfaeecb243944346352c2b04094fe8fcbb5de89685b2dcb3cb00d6.png",
+        "sha256": "08785d8feacfaeecb243944346352c2b04094fe8fcbb5de89685b2dcb3cb00d6",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-4-por-movistar-plus-es.png",
+        "bytes": 3549,
+        "width": 512,
+        "height": 152
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-0cefb838b89f209aa9991166ffa08f84f3250adb6885dace7b6bef84cc5785e5.png",
+        "sha256": "0cefb838b89f209aa9991166ffa08f84f3250adb6885dace7b6bef84cc5785e5",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-5-por-movistar-plus-es.png",
+        "bytes": 3737,
+        "width": 512,
+        "height": 152
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-849bc11d0108c54b3e90c0b11fbbec1c6a092cd31fb2046c1847628905289d2b.png",
+        "sha256": "849bc11d0108c54b3e90c0b11fbbec1c6a092cd31fb2046c1847628905289d2b",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-6-por-movistar-plus-es.png",
+        "bytes": 3780,
+        "width": 512,
+        "height": 152
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-e6981b5001de95e9a1937c6267c4e5a336b108d6df95c25f6fc02be1857fe46f.png",
+        "sha256": "e6981b5001de95e9a1937c6267c4e5a336b108d6df95c25f6fc02be1857fe46f",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-7-por-movistar-plus-es.png",
+        "bytes": 3605,
+        "width": 512,
+        "height": 152
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-6a4672a1aba431bc4a55770a7ac0a00a119905dad9941d35e27b852b604f9f33.png",
+        "sha256": "6a4672a1aba431bc4a55770a7ac0a00a119905dad9941d35e27b852b604f9f33",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png",
+        "bytes": 3746,
+        "width": 512,
+        "height": 180
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-d0a3d2f855538e85752e8c3bc3a97967b414e08025f5b4c3d444617c64a43b60.png",
+        "sha256": "d0a3d2f855538e85752e8c3bc3a97967b414e08025f5b4c3d444617c64a43b60",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-2-por-movistar-plus-es.png",
+        "bytes": 4082,
+        "width": 512,
+        "height": 262
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-d40ab56630dd15a6b94ab72cea92ae8e9502b5cc8185fc046871e9cec92762bb.png",
+        "sha256": "d40ab56630dd15a6b94ab72cea92ae8e9502b5cc8185fc046871e9cec92762bb",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-3-por-movistar-plus-es.png",
+        "bytes": 4604,
+        "width": 512,
+        "height": 248
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-0004bc208a726b5baa2e798065ebedd17b315d0cc187e1399519e25b5f513a02.png",
+        "sha256": "0004bc208a726b5baa2e798065ebedd17b315d0cc187e1399519e25b5f513a02",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-hypermotion-3-es.png",
+        "bytes": 4287,
+        "width": 512,
+        "height": 138
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-9391101a154e346c8f043a66e7a1d7f6817ec3322d39a5aa4e76d4f1c36a256d.png",
+        "sha256": "9391101a154e346c8f043a66e7a1d7f6817ec3322d39a5aa4e76d4f1c36a256d",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-hypermotion-es.png",
+        "bytes": 5277,
+        "width": 512,
+        "height": 167
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-c86aab30e1904594fefccf4273eaebdd505dfa44c2416636a62a0cd6be208801.png",
+        "sha256": "c86aab30e1904594fefccf4273eaebdd505dfa44c2416636a62a0cd6be208801",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/liga-de-campeones-3-por-movistar-plus-es.png",
+        "bytes": 9931,
+        "width": 512,
+        "height": 199
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-36e2f893170e84785949c8abcfb10cb3690679df2e79a979920afef66cd50c92.png",
+        "sha256": "36e2f893170e84785949c8abcfb10cb3690679df2e79a979920afef66cd50c92",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/liga-de-campeones-4-por-movistar-plus-es.png",
+        "bytes": 9700,
+        "width": 512,
+        "height": 199
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-3c81162016c85f755d02941407ef1c71e685da8b0b9c69b8d9a05c60a43957d4.png",
+        "sha256": "3c81162016c85f755d02941407ef1c71e685da8b0b9c69b8d9a05c60a43957d4",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/liga-de-campeones-5-por-movistar-plus-es.png",
+        "bytes": 9935,
+        "width": 512,
+        "height": 199
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-cae3c4e6c6253f18bf052b9f0c9224b5a6530c0bc76816a0a2ab9587ad9935bd.png",
+        "sha256": "cae3c4e6c6253f18bf052b9f0c9224b5a6530c0bc76816a0a2ab9587ad9935bd",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/liga-de-campeones-6-por-movistar-plus-es.png",
+        "bytes": 9879,
+        "width": 512,
+        "height": 199
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-29946b4d88b0573cc5f49a2029f66532cfc045feb1749ecd9439c1e8b7abfb77.png",
+        "sha256": "29946b4d88b0573cc5f49a2029f66532cfc045feb1749ecd9439c1e8b7abfb77",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/liga-de-campeones-7-por-movistar-plus-es.png",
+        "bytes": 9753,
+        "width": 512,
+        "height": 199
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-2fbbed523b38485bafe01180e0a858971c319666200d4016b70b173afc8839df.png",
+        "sha256": "2fbbed523b38485bafe01180e0a858971c319666200d4016b70b173afc8839df",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
+        "bytes": 5567,
+        "width": 512,
+        "height": 241
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-local-provenance.json",
+      "Record": {
+        "File": "tv-33f163b3784c5d48d530282d274f0d6fb30f452770ac4b544e4fc912ce5c2792.png",
+        "sha256": "33f163b3784c5d48d530282d274f0d6fb30f452770ac4b544e4fc912ce5c2792",
+        "source": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png",
+        "bytes": 8906,
+        "width": 512,
+        "height": 239
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-expansion-provenance.json",
+      "Record": {
+        "file": "tv-0182e8b6e2d19af1197eb0a440c95a1bdfc3c9ee1287566cd7b957e3afc29316.png",
+        "sha256": "0182e8b6e2d19af1197eb0a440c95a1bdfc3c9ee1287566cd7b957e3afc29316",
+        "url": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/e7a7cb4c662b7601b2b4200bc649640d4c7e07d5/icon/DAZN%20Baloncesto.png",
+        "names": [
+          "DAZN Baloncesto"
+        ],
+        "metadataSource": "icon/DAZN Baloncesto.png",
+        "gitBlob": "fda15cfd95d5013044a53f03b8bdec082f34520d"
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-expansion-provenance.json",
+      "Record": {
+        "file": "tv-38070956658fc5ee20d510c6fd8bd5a29d16179cbd75eeb72aeb42737a39b076.png",
+        "sha256": "38070956658fc5ee20d510c6fd8bd5a29d16179cbd75eeb72aeb42737a39b076",
+        "url": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/e7a7cb4c662b7601b2b4200bc649640d4c7e07d5/icon/DAZN%20MotoGP.png",
+        "names": [
+          "DAZN MotoGP"
+        ],
+        "metadataSource": "icon/DAZN MotoGP.png",
+        "gitBlob": "af52d4b6ff8b0a516080093617e1287d4f37f528"
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-expansion-provenance.json",
+      "Record": {
+        "file": "tv-79791aa6e016a4f3bf1cd19903559201122d0c074429f697ba8373c3cd808b2a.png",
+        "sha256": "79791aa6e016a4f3bf1cd19903559201122d0c074429f697ba8373c3cd808b2a",
+        "url": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/e7a7cb4c662b7601b2b4200bc649640d4c7e07d5/icon/FOX%20SPORTS%202.png",
+        "names": [
+          "FOX SPORTS 2"
+        ],
+        "metadataSource": "icon/FOX SPORTS 2.png",
+        "gitBlob": "0e84f39d670c1c25f7eccd89a90f867dbebf8943"
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-expansion-provenance.json",
+      "Record": {
+        "file": "tv-13b2c5ff151b65ea39d183b59c1ba55b2ad01b97bbf10a50ed0d9283c0107b96.png",
+        "sha256": "13b2c5ff151b65ea39d183b59c1ba55b2ad01b97bbf10a50ed0d9283c0107b96",
+        "url": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/e7a7cb4c662b7601b2b4200bc649640d4c7e07d5/icon/M%2B%20Baloncesto%202.png",
+        "names": [
+          "M+ Baloncesto 2"
+        ],
+        "metadataSource": "icon/M+ Baloncesto 2.png",
+        "gitBlob": "481a0dcd11f1f63797d93005163f63a75b26e226"
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-expansion-provenance.json",
+      "Record": {
+        "file": "tv-ffd6cd3d473e37341ff7090ba3a9afb602d39e242f88cecb6359c637a394c0d0.png",
+        "sha256": "ffd6cd3d473e37341ff7090ba3a9afb602d39e242f88cecb6359c637a394c0d0",
+        "url": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/e7a7cb4c662b7601b2b4200bc649640d4c7e07d5/icon/M%2B%20Baloncesto%203.png",
+        "names": [
+          "M+ Baloncesto 3"
+        ],
+        "metadataSource": "icon/M+ Baloncesto 3.png",
+        "gitBlob": "ea6d70f06098bf4273f0e88470d9d1d2c9090072"
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-expansion-provenance.json",
+      "Record": {
+        "file": "tv-726ea0d4e8fb1439efae16f522ebd5c4e91d3a05e96b5e18c2fdd4437a4bbe4c.png",
+        "sha256": "726ea0d4e8fb1439efae16f522ebd5c4e91d3a05e96b5e18c2fdd4437a4bbe4c",
+        "url": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/e7a7cb4c662b7601b2b4200bc649640d4c7e07d5/icon/M%2B%20Baloncesto.png",
+        "names": [
+          "M+ Baloncesto"
+        ],
+        "metadataSource": "icon/M+ Baloncesto.png",
+        "gitBlob": "40e9d6d553b31b1a8f75931056fecc8c4f1b760b"
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-expansion-provenance.json",
+      "Record": {
+        "file": "tv-25c85047f98f1238d709764df74e1fcc78588a8e471335ab864f5c455dd82824.png",
+        "sha256": "25c85047f98f1238d709764df74e1fcc78588a8e471335ab864f5c455dd82824",
+        "url": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/e7a7cb4c662b7601b2b4200bc649640d4c7e07d5/icon/M%2B%20Vamos%202.png",
+        "names": [
+          "M+ Vamos 2"
+        ],
+        "metadataSource": "icon/M+ Vamos 2.png",
+        "gitBlob": "d8330b121ecd129d9e98feb78c379be8efa7f19a"
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-expansion-provenance.json",
+      "Record": {
+        "file": "tv-1548b5dfe92a84065e62462a3b865161a3b14ecb45b39e4c61ec2a288d3c97e0.png",
+        "sha256": "1548b5dfe92a84065e62462a3b865161a3b14ecb45b39e4c61ec2a288d3c97e0",
+        "url": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/e7a7cb4c662b7601b2b4200bc649640d4c7e07d5/icon/M%2B%20Vamos%203.png",
+        "names": [
+          "M+ Vamos 3"
+        ],
+        "metadataSource": "icon/M+ Vamos 3.png",
+        "gitBlob": "b590dc464e80c67905329ea7e42bec238185798d"
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-expansion-provenance.json",
+      "Record": {
+        "file": "tv-f6295f4ac50d804a2b7a9961fe6a0f080b119a6e6f89caa1e75dd05f8cfe1054.png",
+        "sha256": "f6295f4ac50d804a2b7a9961fe6a0f080b119a6e6f89caa1e75dd05f8cfe1054",
+        "url": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/e7a7cb4c662b7601b2b4200bc649640d4c7e07d5/icon/Sky%20Sport%20Tennis.png",
+        "names": [
+          "Sky Sport Tennis"
+        ],
+        "metadataSource": "icon/Sky Sport Tennis.png",
+        "gitBlob": "5853d6ba22dfe10f030705e0fff67c4afeb85a6f"
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-expansion-provenance.json",
+      "Record": {
+        "file": "tv-9eba0456348c5e39f2257cad42f7d033f9940d8173fbc0b493e98fc3da0724b3.png",
+        "sha256": "9eba0456348c5e39f2257cad42f7d033f9940d8173fbc0b493e98fc3da0724b3",
+        "url": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/e7a7cb4c662b7601b2b4200bc649640d4c7e07d5/icon/Sport%20TV%203.png",
+        "names": [
+          "Sport TV 3"
+        ],
+        "metadataSource": "icon/Sport TV 3.png",
+        "gitBlob": "96fde1218977f46ec04e24e1774c15ff5098944b"
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-expansion-provenance.json",
+      "Record": {
+        "file": "tv-040c0ff61f113784c215609885fe5bb9bea0abc54de384cbacc76936e7a95833.png",
+        "sha256": "040c0ff61f113784c215609885fe5bb9bea0abc54de384cbacc76936e7a95833",
+        "url": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/e7a7cb4c662b7601b2b4200bc649640d4c7e07d5/icon/Tennis%20Channel.png",
+        "names": [
+          "Tennis Channel",
+          "TennisChannel",
+          "Tennis Chanel"
+        ],
+        "metadataSource": "icon/Tennis Channel.png",
+        "gitBlob": "a8649e5405eaf3b610ea75ee960fcc40c6ab018a"
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-expansion-provenance.json",
+      "Record": {
+        "file": "tv-4257ef05e23de9577225c61ad0c49275cebfbc39f940c58ff561cefc1b9285fc.png",
+        "sha256": "4257ef05e23de9577225c61ad0c49275cebfbc39f940c58ff561cefc1b9285fc",
+        "url": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/e7a7cb4c662b7601b2b4200bc649640d4c7e07d5/icon/beIN%20SPORTS.png",
+        "names": [
+          "beIN SPORTS"
+        ],
+        "metadataSource": "icon/beIN SPORTS.png",
+        "gitBlob": "b06b092aa0491b1fb8545fcf37b794284b1c2ff2"
+      }
+    },
+    {
+      "SourceDocument": "channel-logos-expansion-provenance.json",
+      "Record": {
+        "file": "tv-f13b0aa634a09c4dd846c51b163b2a4e01f5135ea820b985a5185b83a014146a.webp",
+        "sha256": "f13b0aa634a09c4dd846c51b163b2a4e01f5135ea820b985a5185b83a014146a",
+        "url": "https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es",
+        "names": [
+          "RFEF TV",
+          "RFEFTV",
+          "RFEF.TV"
+        ],
+        "metadataSource": "https://raw.githubusercontent.com/JoseIbanez/testing/3992fb9a8513aed2b9958f57366fc4e93e731b5a/telegram/bot1/sample-data/elcano.old",
+        "gitBlob": null
+      }
+    }
+  ],
+  "Files": [
+    {
+      "File": "tv-0004bc208a726b5baa2e798065ebedd17b315d0cc187e1399519e25b5f513a02.png",
+      "SHA256": "0004bc208a726b5baa2e798065ebedd17b315d0cc187e1399519e25b5f513a02"
+    },
+    {
+      "File": "tv-0182e8b6e2d19af1197eb0a440c95a1bdfc3c9ee1287566cd7b957e3afc29316.png",
+      "SHA256": "0182e8b6e2d19af1197eb0a440c95a1bdfc3c9ee1287566cd7b957e3afc29316"
+    },
+    {
+      "File": "tv-040c0ff61f113784c215609885fe5bb9bea0abc54de384cbacc76936e7a95833.png",
+      "SHA256": "040c0ff61f113784c215609885fe5bb9bea0abc54de384cbacc76936e7a95833"
+    },
+    {
+      "File": "tv-05d6ae9e842d4806cd4d4e464dd3db8d814bfa15ca52468f47cdb93de97f1976.png",
+      "SHA256": "05d6ae9e842d4806cd4d4e464dd3db8d814bfa15ca52468f47cdb93de97f1976"
+    },
+    {
+      "File": "tv-08785d8feacfaeecb243944346352c2b04094fe8fcbb5de89685b2dcb3cb00d6.png",
+      "SHA256": "08785d8feacfaeecb243944346352c2b04094fe8fcbb5de89685b2dcb3cb00d6"
+    },
+    {
+      "File": "tv-0cefb838b89f209aa9991166ffa08f84f3250adb6885dace7b6bef84cc5785e5.png",
+      "SHA256": "0cefb838b89f209aa9991166ffa08f84f3250adb6885dace7b6bef84cc5785e5"
+    },
+    {
+      "File": "tv-13b2c5ff151b65ea39d183b59c1ba55b2ad01b97bbf10a50ed0d9283c0107b96.png",
+      "SHA256": "13b2c5ff151b65ea39d183b59c1ba55b2ad01b97bbf10a50ed0d9283c0107b96"
+    },
+    {
+      "File": "tv-1548b5dfe92a84065e62462a3b865161a3b14ecb45b39e4c61ec2a288d3c97e0.png",
+      "SHA256": "1548b5dfe92a84065e62462a3b865161a3b14ecb45b39e4c61ec2a288d3c97e0"
+    },
+    {
+      "File": "tv-1dda823b033145fdacedc6bc07c603d227102ab159a78aaa11626364cad6d4c1.png",
+      "SHA256": "1dda823b033145fdacedc6bc07c603d227102ab159a78aaa11626364cad6d4c1"
+    },
+    {
+      "File": "tv-25c85047f98f1238d709764df74e1fcc78588a8e471335ab864f5c455dd82824.png",
+      "SHA256": "25c85047f98f1238d709764df74e1fcc78588a8e471335ab864f5c455dd82824"
+    },
+    {
+      "File": "tv-287a35b1aa8208574c9b250d7a087d70c925598f953125dbf07426b7b1bbaacb.png",
+      "SHA256": "287a35b1aa8208574c9b250d7a087d70c925598f953125dbf07426b7b1bbaacb"
+    },
+    {
+      "File": "tv-29946b4d88b0573cc5f49a2029f66532cfc045feb1749ecd9439c1e8b7abfb77.png",
+      "SHA256": "29946b4d88b0573cc5f49a2029f66532cfc045feb1749ecd9439c1e8b7abfb77"
+    },
+    {
+      "File": "tv-2fbbed523b38485bafe01180e0a858971c319666200d4016b70b173afc8839df.png",
+      "SHA256": "2fbbed523b38485bafe01180e0a858971c319666200d4016b70b173afc8839df"
+    },
+    {
+      "File": "tv-310fda3259ce67d71653e8c40dd2d7f39ba4ca658debc1de4043bb0ed05f677d.png",
+      "SHA256": "310fda3259ce67d71653e8c40dd2d7f39ba4ca658debc1de4043bb0ed05f677d"
+    },
+    {
+      "File": "tv-33f163b3784c5d48d530282d274f0d6fb30f452770ac4b544e4fc912ce5c2792.png",
+      "SHA256": "33f163b3784c5d48d530282d274f0d6fb30f452770ac4b544e4fc912ce5c2792"
+    },
+    {
+      "File": "tv-34acabfefc6ad7157ac40aa533ac9ca2bd99036c587a4e39841d859380a4961f.png",
+      "SHA256": "34acabfefc6ad7157ac40aa533ac9ca2bd99036c587a4e39841d859380a4961f"
+    },
+    {
+      "File": "tv-36e2f893170e84785949c8abcfb10cb3690679df2e79a979920afef66cd50c92.png",
+      "SHA256": "36e2f893170e84785949c8abcfb10cb3690679df2e79a979920afef66cd50c92"
+    },
+    {
+      "File": "tv-38070956658fc5ee20d510c6fd8bd5a29d16179cbd75eeb72aeb42737a39b076.png",
+      "SHA256": "38070956658fc5ee20d510c6fd8bd5a29d16179cbd75eeb72aeb42737a39b076"
+    },
+    {
+      "File": "tv-3c81162016c85f755d02941407ef1c71e685da8b0b9c69b8d9a05c60a43957d4.png",
+      "SHA256": "3c81162016c85f755d02941407ef1c71e685da8b0b9c69b8d9a05c60a43957d4"
+    },
+    {
+      "File": "tv-4257ef05e23de9577225c61ad0c49275cebfbc39f940c58ff561cefc1b9285fc.png",
+      "SHA256": "4257ef05e23de9577225c61ad0c49275cebfbc39f940c58ff561cefc1b9285fc"
+    },
+    {
+      "File": "tv-4c1d6423361862e59cf1987e61e9bceed2e81902c4c89ad222547b287ab9057c.png",
+      "SHA256": "4c1d6423361862e59cf1987e61e9bceed2e81902c4c89ad222547b287ab9057c"
+    },
+    {
+      "File": "tv-4f944e614ff63dd1b2f4c1a1213d0904af72f1c6d894a9564bf148a248e8bb39.png",
+      "SHA256": "4f944e614ff63dd1b2f4c1a1213d0904af72f1c6d894a9564bf148a248e8bb39"
+    },
+    {
+      "File": "tv-4fad78a85fa88f0d12b9e55af255977e6404cb8f27ab7729d707e76e585358e7.png",
+      "SHA256": "4fad78a85fa88f0d12b9e55af255977e6404cb8f27ab7729d707e76e585358e7"
+    },
+    {
+      "File": "tv-514143c68d1366bfbf823a5dae1e8bb49676cecdad8c91ff221c77edb3549d8a.png",
+      "SHA256": "514143c68d1366bfbf823a5dae1e8bb49676cecdad8c91ff221c77edb3549d8a"
+    },
+    {
+      "File": "tv-535f6a5fcd6ba6fedfe0392eef90fb072f38c9d3b4813bb04fa6028f4781a609.png",
+      "SHA256": "535f6a5fcd6ba6fedfe0392eef90fb072f38c9d3b4813bb04fa6028f4781a609"
+    },
+    {
+      "File": "tv-5eefdab7097b7c210b7a751d5193a2d09f18feae5eafc83e9dded638ed515e55.png",
+      "SHA256": "5eefdab7097b7c210b7a751d5193a2d09f18feae5eafc83e9dded638ed515e55"
+    },
+    {
+      "File": "tv-6403c0c18909a78c440885a71db12d5c78bae31a24825878bac4ce2f5579cfa7.png",
+      "SHA256": "6403c0c18909a78c440885a71db12d5c78bae31a24825878bac4ce2f5579cfa7"
+    },
+    {
+      "File": "tv-6a4672a1aba431bc4a55770a7ac0a00a119905dad9941d35e27b852b604f9f33.png",
+      "SHA256": "6a4672a1aba431bc4a55770a7ac0a00a119905dad9941d35e27b852b604f9f33"
+    },
+    {
+      "File": "tv-721a943fd5976838c217fede10b0c4672b2cf5f5f99df4fd013cd9e38f118e3c.png",
+      "SHA256": "721a943fd5976838c217fede10b0c4672b2cf5f5f99df4fd013cd9e38f118e3c"
+    },
+    {
+      "File": "tv-726ea0d4e8fb1439efae16f522ebd5c4e91d3a05e96b5e18c2fdd4437a4bbe4c.png",
+      "SHA256": "726ea0d4e8fb1439efae16f522ebd5c4e91d3a05e96b5e18c2fdd4437a4bbe4c"
+    },
+    {
+      "File": "tv-79791aa6e016a4f3bf1cd19903559201122d0c074429f697ba8373c3cd808b2a.png",
+      "SHA256": "79791aa6e016a4f3bf1cd19903559201122d0c074429f697ba8373c3cd808b2a"
+    },
+    {
+      "File": "tv-7eba4ca98550fedfc62203c0d236a3643dcabd4a7719063c0b7ecb478dcd1b2d.png",
+      "SHA256": "7eba4ca98550fedfc62203c0d236a3643dcabd4a7719063c0b7ecb478dcd1b2d"
+    },
+    {
+      "File": "tv-849bc11d0108c54b3e90c0b11fbbec1c6a092cd31fb2046c1847628905289d2b.png",
+      "SHA256": "849bc11d0108c54b3e90c0b11fbbec1c6a092cd31fb2046c1847628905289d2b"
+    },
+    {
+      "File": "tv-9049a2cc7619914ed626fa115f04834529c80abdff5e9e3ae43600d810722a63.png",
+      "SHA256": "9049a2cc7619914ed626fa115f04834529c80abdff5e9e3ae43600d810722a63"
+    },
+    {
+      "File": "tv-90cabc41ef062c1cdfb0a05da3808ec5bbb42870c9510fe7fba7908facdf4f39.png",
+      "SHA256": "90cabc41ef062c1cdfb0a05da3808ec5bbb42870c9510fe7fba7908facdf4f39"
+    },
+    {
+      "File": "tv-9391101a154e346c8f043a66e7a1d7f6817ec3322d39a5aa4e76d4f1c36a256d.png",
+      "SHA256": "9391101a154e346c8f043a66e7a1d7f6817ec3322d39a5aa4e76d4f1c36a256d"
+    },
+    {
+      "File": "tv-9eba0456348c5e39f2257cad42f7d033f9940d8173fbc0b493e98fc3da0724b3.png",
+      "SHA256": "9eba0456348c5e39f2257cad42f7d033f9940d8173fbc0b493e98fc3da0724b3"
+    },
+    {
+      "File": "tv-a7226a3660da396e03b0b084e592863e25dccf3a879aa798463a0d3c15b3a848.png",
+      "SHA256": "a7226a3660da396e03b0b084e592863e25dccf3a879aa798463a0d3c15b3a848"
+    },
+    {
+      "File": "tv-a741af3409d2ebf382f686a7ce15006e941745ffcbbd5c03c0b03c667c28b274.png",
+      "SHA256": "a741af3409d2ebf382f686a7ce15006e941745ffcbbd5c03c0b03c667c28b274"
+    },
+    {
+      "File": "tv-bd638ac3e877d8a54b34b2bcb65788150fabb20ed3985f03d7c951ba282d8f3d.png",
+      "SHA256": "bd638ac3e877d8a54b34b2bcb65788150fabb20ed3985f03d7c951ba282d8f3d"
+    },
+    {
+      "File": "tv-be621e3a60408b706bba6616bac1fc41b07bc952b25e4ef7bca66d10700c5f14.png",
+      "SHA256": "be621e3a60408b706bba6616bac1fc41b07bc952b25e4ef7bca66d10700c5f14"
+    },
+    {
+      "File": "tv-c86aab30e1904594fefccf4273eaebdd505dfa44c2416636a62a0cd6be208801.png",
+      "SHA256": "c86aab30e1904594fefccf4273eaebdd505dfa44c2416636a62a0cd6be208801"
+    },
+    {
+      "File": "tv-cae3c4e6c6253f18bf052b9f0c9224b5a6530c0bc76816a0a2ab9587ad9935bd.png",
+      "SHA256": "cae3c4e6c6253f18bf052b9f0c9224b5a6530c0bc76816a0a2ab9587ad9935bd"
+    },
+    {
+      "File": "tv-d0a3d2f855538e85752e8c3bc3a97967b414e08025f5b4c3d444617c64a43b60.png",
+      "SHA256": "d0a3d2f855538e85752e8c3bc3a97967b414e08025f5b4c3d444617c64a43b60"
+    },
+    {
+      "File": "tv-d40ab56630dd15a6b94ab72cea92ae8e9502b5cc8185fc046871e9cec92762bb.png",
+      "SHA256": "d40ab56630dd15a6b94ab72cea92ae8e9502b5cc8185fc046871e9cec92762bb"
+    },
+    {
+      "File": "tv-ddc5bdd7511d6e4fc495e285e2859e1553d05907f1647baa1c788541b928ada9.png",
+      "SHA256": "ddc5bdd7511d6e4fc495e285e2859e1553d05907f1647baa1c788541b928ada9"
+    },
+    {
+      "File": "tv-e6981b5001de95e9a1937c6267c4e5a336b108d6df95c25f6fc02be1857fe46f.png",
+      "SHA256": "e6981b5001de95e9a1937c6267c4e5a336b108d6df95c25f6fc02be1857fe46f"
+    },
+    {
+      "File": "tv-f13b0aa634a09c4dd846c51b163b2a4e01f5135ea820b985a5185b83a014146a.webp",
+      "SHA256": "f13b0aa634a09c4dd846c51b163b2a4e01f5135ea820b985a5185b83a014146a"
+    },
+    {
+      "File": "tv-f6295f4ac50d804a2b7a9961fe6a0f080b119a6e6f89caa1e75dd05f8cfe1054.png",
+      "SHA256": "f6295f4ac50d804a2b7a9961fe6a0f080b119a6e6f89caa1e75dd05f8cfe1054"
+    },
+    {
+      "File": "tv-f85ee7096ffd4a22d3f05ad05715e621c7f2d6293ec4bf0940c542ce59fb82f5.png",
+      "SHA256": "f85ee7096ffd4a22d3f05ad05715e621c7f2d6293ec4bf0940c542ce59fb82f5"
+    },
+    {
+      "File": "tv-fa13e94d67a3121ba30b22909d7e615620be2382887afe900cac8ec92d991e83.png",
+      "SHA256": "fa13e94d67a3121ba30b22909d7e615620be2382887afe900cac8ec92d991e83"
+    },
+    {
+      "File": "tv-ffd6cd3d473e37341ff7090ba3a9afb602d39e242f88cecb6359c637a394c0d0.png",
+      "SHA256": "ffd6cd3d473e37341ff7090ba3a9afb602d39e242f88cecb6359c637a394c0d0"
+    }
+  ]
+}
